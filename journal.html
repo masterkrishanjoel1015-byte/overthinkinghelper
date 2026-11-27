@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thought Journal | Overthinking Helper</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">🌌 Overthinking Helper</div>
+
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="mood.html">Mood</a>
+        <a href="journal.html">Journal</a>
+        <a href="history.html">History</a>
+    </nav>
+</header>
+
+<main class="page-container">
+
+    <section class="page-heading">
+        <p class="welcome">EXPRESS YOUR THOUGHTS</p>
+
+        <h1>My Thought Journal 📖</h1>
+
+        <p>
+            A peaceful place to write, reflect and understand your thoughts.
+        </p>
+    </section>
+
+    <section class="content-card">
+
+        <h2>Create a New Journal Entry</h2>
+
+        <form id="journalForm">
+
+            <div class="form-group">
+                <label for="journalTitle">Journal Title</label>
+
+                <input
+                    type="text"
+                    id="journalTitle"
+                    placeholder="Give your thoughts a title..."
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="journalMood">How Are You Feeling?</label>
+
+                <select id="journalMood" required>
+                    <option value="">Select your feeling</option>
+                    <option value="Happy">😊 Happy</option>
+                    <option value="Sad">😢 Sad</option>
+                    <option value="Angry">😡 Angry</option>
+                    <option value="Anxious">😰 Anxious</option>
+                    <option value="Calm">😌 Calm</option>
+                    <option value="Tired">😴 Tired</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="journalContent">Write Your Thoughts</label>
+
+                <textarea
+                    id="journalContent"
+                    rows="8"
+                    placeholder="Dear Journal, today I feel..."
+                    required
+                ></textarea>
+            </div>
+
+            <button type="submit" class="btn primary-btn full-btn">
+                Save Journal Entry 💛
+            </button>
+
+        </form>
+
+        <p id="journalMessage" class="message"></p>
+
+    </section>
+
+    <section class="content-card">
+
+        <h2>My Saved Journal Entries</h2>
+
+        <div class="form-group">
+            <label for="journalSearch">Search Journal</label>
+
+            <input
+                type="search"
+                id="journalSearch"
+                placeholder="Search your journal entries..."
+            >
+        </div>
+
+        <div id="journalList" class="history-list">
+
+            <p class="empty-message">
+                Your saved journal entries will appear here. 🌸
+            </p>
+
+        </div>
+
+    </section>
+
+    <div class="page-links">
+
+        <a href="dashboard.html" class="btn secondary-btn">
+            Back to Dashboard
+        </a>
+
+    </div>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 Overthinking Helper 🌌</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

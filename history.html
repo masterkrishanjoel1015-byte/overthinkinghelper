@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mood History | Overthinking Helper</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">🌌 Overthinking Helper</div>
+
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="mood.html">Mood</a>
+        <a href="history.html">History</a>
+        <a href="journal.html">Journal</a>
+    </nav>
+</header>
+
+<main class="page-container">
+
+    <section class="page-heading">
+        <p class="welcome">YOUR EMOTIONAL JOURNEY</p>
+
+        <h1>Mood History 📊</h1>
+
+        <p>
+            Look back at your previous emotions and understand your journey.
+        </p>
+    </section>
+
+    <section class="content-card">
+
+        <div class="section-title-row">
+            <div>
+                <h2>Your Previous Mood Records</h2>
+                <p class="form-description">
+                    All your saved emotions appear here.
+                </p>
+            </div>
+
+            <button
+                type="button"
+                class="btn secondary-btn"
+                onclick="exportMoodHistory()"
+            >
+                Export CSV ↓
+            </button>
+        </div>
+
+        <div id="moodHistoryList" class="history-list">
+
+            <p class="empty-message">
+                No mood records available yet.
+                Start tracking your emotions today! 🌷
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="quote-section">
+        <h2>Remember 🌸</h2>
+
+        <p>
+            Every emotion is part of your journey.
+            Give yourself time to understand and grow.
+        </p>
+    </section>
+
+    <div class="page-links">
+
+        <a href="mood.html" class="btn primary-btn">
+            Record New Mood +
+        </a>
+
+        <a href="dashboard.html" class="btn secondary-btn">
+            Back to Dashboard
+        </a>
+
+    </div>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 Overthinking Helper 🌌</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

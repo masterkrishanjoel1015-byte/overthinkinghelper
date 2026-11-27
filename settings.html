@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings | Overthinking Helper</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">🌌 Overthinking Helper</div>
+
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="mood.html">Mood</a>
+        <a href="journal.html">Journal</a>
+        <a href="settings.html">Settings</a>
+    </nav>
+</header>
+
+<main class="page-container">
+
+    <section class="page-heading">
+        <p class="welcome">PERSONALISE YOUR EXPERIENCE</p>
+
+        <h1>Application Settings ⚙️</h1>
+
+        <p>
+            Manage your profile and customise your peaceful space.
+        </p>
+    </section>
+
+    <section class="content-card">
+
+        <h2>My Profile 👤</h2>
+
+        <div class="profile-details">
+
+            <div class="form-group">
+                <label for="profileName">Full Name</label>
+
+                <input
+                    type="text"
+                    id="profileName"
+                    placeholder="Your name"
+                    readonly
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="profileEmail">Email Address</label>
+
+                <input
+                    type="email"
+                    id="profileEmail"
+                    placeholder="Your email"
+                    readonly
+                >
+            </div>
+
+        </div>
+
+        <p id="profileMessage" class="message"></p>
+
+    </section>
+
+    <section class="content-card">
+
+        <h2>Appearance Settings 🌸</h2>
+
+        <p class="form-description">
+            Customise the appearance of your application.
+        </p>
+
+        <div class="setting-option">
+
+            <div>
+                <h3>Reduce Sakura Petals</h3>
+                <p>Reduce the falling flower-petal animation.</p>
+            </div>
+
+            <label class="setting-toggle">
+                <input
+                    type="checkbox"
+                    id="reducePetals"
+                >
+                <span>Enable</span>
+            </label>
+
+        </div>
+
+        <button
+            type="button"
+            class="btn primary-btn"
+            onclick="saveSettings()"
+        >
+            Save Preferences
+        </button>
+
+        <p id="settingsMessage" class="message"></p>
+
+    </section>
+
+    <section class="content-card">
+
+        <h2>Data Management 🗂️</h2>
+
+        <p class="form-description">
+            Manage your saved mood, journal and sleep records.
+        </p>
+
+        <button
+            type="button"
+            class="btn danger-btn"
+            onclick="clearWellnessData()"
+        >
+            Clear Wellness Data
+        </button>
+
+        <p class="small-note">
+            Warning: This action permanently removes your saved
+            mood, journal and sleep records from this browser.
+        </p>
+
+        <p id="dataMessage" class="message"></p>
+
+    </section>
+
+    <section class="content-card">
+
+        <h2>Account Settings 🔐</h2>
+
+        <p class="form-description">
+            Sign out of your current account.
+        </p>
+
+        <button
+            type="button"
+            class="btn secondary-btn"
+            onclick="logout()"
+        >
+            Logout
+        </button>
+
+    </section>
+
+    <div class="page-links">
+        <a href="dashboard.html" class="btn secondary-btn">
+            Back to Dashboard
+        </a>
+    </div>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 Overthinking Helper 🌌</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

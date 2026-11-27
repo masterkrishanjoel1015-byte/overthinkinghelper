@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Overthinking Helper</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">🌌 Overthinking Helper</div>
+
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="mood.html">Mood</a>
+        <a href="journal.html">Journal</a>
+        <a href="settings.html">Settings</a>
+        <a href="#" onclick="logout()">Logout</a>
+    </nav>
+</header>
+
+<main class="page-container">
+
+    <section class="dashboard-welcome">
+        <p class="welcome">YOUR PERSONAL PEACEFUL SPACE</p>
+
+        <h1 id="dashboardGreeting">
+            Welcome to Your Universe 🌸
+        </h1>
+
+        <p>
+            Take a moment for yourself. Every small step matters.
+        </p>
+    </section>
+
+    <section class="dashboard-summary">
+
+        <div class="summary-card">
+            <div class="feature-icon">🌷</div>
+            <h3>Mood Records</h3>
+            <p class="summary-number" id="moodCount">0</p>
+            <span>Total moods recorded</span>
+        </div>
+
+        <div class="summary-card">
+            <div class="feature-icon">💭</div>
+            <h3>Journal Entries</h3>
+            <p class="summary-number" id="journalCount">0</p>
+            <span>Your saved thoughts</span>
+        </div>
+
+        <div class="summary-card">
+            <div class="feature-icon">🌙</div>
+            <h3>Sleep Records</h3>
+            <p class="summary-number" id="sleepCount">0</p>
+            <span>Your saved sleep records</span>
+        </div>
+
+    </section>
+
+    <section class="dashboard-features">
+
+        <h2>Explore Your Features</h2>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <div class="feature-icon">🌷</div>
+                <h3>Daily Emotions</h3>
+                <p>Record how you feel today.</p>
+                <a href="mood.html">Open Mood Tracker →</a>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📖</div>
+                <h3>Daily Journal</h3>
+                <p>Write and organise your thoughts.</p>
+                <a href="journal.html">Open Journal →</a>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📊</div>
+                <h3>Mood History</h3>
+                <p>View your previous mood records.</p>
+                <a href="history.html">View History →</a>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🌙</div>
+                <h3>Sleep Tracker</h3>
+                <p>Monitor your sleeping routine.</p>
+                <a href="sleep.html">Track Sleep →</a>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🧘</div>
+                <h3>Breathing Exercise</h3>
+                <p>Take a peaceful breathing break.</p>
+                <a href="breathing.html">Start Exercise →</a>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">⚙️</div>
+                <h3>Settings</h3>
+                <p>Manage your application preferences.</p>
+                <a href="settings.html">Open Settings →</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="quote-section">
+        <h2>Your Daily Reminder 🌸</h2>
+
+        <p id="dailyQuote">
+            You deserve peace, happiness and time to grow.
+        </p>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 Overthinking Helper</p>
+    <p>Your Mind Has Its Own Universe 🌌</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

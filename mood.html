@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mood Tracker | Overthinking Helper</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">🌌 Overthinking Helper</div>
+
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="mood.html">Mood</a>
+        <a href="history.html">History</a>
+        <a href="journal.html">Journal</a>
+    </nav>
+</header>
+
+<main class="page-container">
+
+    <section class="page-heading">
+        <p class="welcome">UNDERSTAND YOUR FEELINGS</p>
+        <h1>Daily Mood Tracker 🌷</h1>
+        <p>Take a moment to understand how you feel today.</p>
+    </section>
+
+    <section class="content-card">
+
+        <h2>How Are You Feeling Today?</h2>
+
+        <p class="form-description">
+            Choose the emotion that best describes your mood.
+        </p>
+
+        <form id="moodForm">
+
+            <div class="mood-options">
+
+                <label class="mood-option">
+                    <input type="radio" name="mood" value="Happy" required>
+                    <span>😊</span>
+                    <p>Happy</p>
+                </label>
+
+                <label class="mood-option">
+                    <input type="radio" name="mood" value="Sad">
+                    <span>😢</span>
+                    <p>Sad</p>
+                </label>
+
+                <label class="mood-option">
+                    <input type="radio" name="mood" value="Angry">
+                    <span>😡</span>
+                    <p>Angry</p>
+                </label>
+
+                <label class="mood-option">
+                    <input type="radio" name="mood" value="Anxious">
+                    <span>😰</span>
+                    <p>Anxious</p>
+                </label>
+
+                <label class="mood-option">
+                    <input type="radio" name="mood" value="Calm">
+                    <span>😌</span>
+                    <p>Calm</p>
+                </label>
+
+                <label class="mood-option">
+                    <input type="radio" name="mood" value="Tired">
+                    <span>😴</span>
+                    <p>Tired</p>
+                </label>
+
+            </div>
+
+            <div class="form-group">
+                <label for="moodNote">Write About Your Feelings</label>
+
+                <textarea
+                    id="moodNote"
+                    rows="5"
+                    placeholder="What happened today? How are you feeling?"
+                ></textarea>
+            </div>
+
+            <button type="submit" class="btn primary-btn full-btn">
+                Save My Mood 💛
+            </button>
+
+        </form>
+
+        <p id="moodMessage" class="message"></p>
+
+    </section>
+
+    <div class="page-links">
+        <a href="history.html" class="btn secondary-btn">
+            View Mood History →
+        </a>
+
+        <a href="dashboard.html" class="btn secondary-btn">
+            Back to Dashboard
+        </a>
+    </div>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 Overthinking Helper 🌌</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

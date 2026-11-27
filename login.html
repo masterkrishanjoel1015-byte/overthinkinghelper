@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Overthinking Helper</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">🌌 Overthinking Helper</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="signup.html">Sign Up</a>
+    </nav>
+</header>
+
+<main class="auth-container">
+
+    <div class="auth-card">
+
+        <div class="auth-icon">🌸</div>
+
+        <h1>Welcome Back</h1>
+
+        <p class="auth-description">
+            Enter your details and return to your peaceful universe.
+        </p>
+
+        <form id="loginForm">
+
+            <div class="form-group">
+                <label for="loginEmail">Email Address</label>
+                <input
+                    type="email"
+                    id="loginEmail"
+                    placeholder="Enter your email"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="loginPassword">Password</label>
+                <input
+                    type="password"
+                    id="loginPassword"
+                    placeholder="Enter your password"
+                    required
+                >
+            </div>
+
+            <button type="submit" class="btn primary-btn full-btn">
+                Login ✨
+            </button>
+
+        </form>
+
+        <p class="auth-switch">
+            Don't have an account?
+            <a href="signup.html">Create Account</a>
+        </p>
+
+        <p class="back-home">
+            <a href="index.html">← Back to Home</a>
+        </p>
+
+        <p id="loginMessage" class="message"></p>
+
+    </div>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 Overthinking Helper 🌌</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
